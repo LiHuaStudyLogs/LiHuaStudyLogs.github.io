@@ -8,6 +8,7 @@ categories:
     - 我Blog的总目录
     - Markdown and Front Matter
     - shortcodes 
+    - java basic
 tags:
     - Blog导航
     - weight-1 

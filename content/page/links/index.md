@@ -5,6 +5,10 @@ links:
     description: 【学习编程】word形式的笔记，与电脑相关的知识点
     website: https://github.com/LiHuaStudyLogs/code
     image: 99d67acc61b7b180.png
+  - title: Markdown语法
+    description: 快速查看markdown的语法
+    website: https://markdown.com.cn/basic-syntax/images.html
+    image: ODF.png
 menu:
     main: 
         weight: 4

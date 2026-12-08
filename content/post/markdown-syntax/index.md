@@ -4,6 +4,7 @@ date: 2026-11-07
 description: 学习markdown语法和文件头语法，这是我们hugo搭建Blog的基础知识，影响文章的显示和语法，必须先学会
 tags: 
     - skill
+    - weight-2
 categories:
     - syntax of markdown
     - syntax of Front Matter
@@ -55,6 +56,11 @@ This article offers a sample of basic Markdown syntax that can be used in Hugo c
 
 `被引用内容`      
 【文本用``框住】，我们一般对文本中的命令/代码使用
+
+### 图片添加
+图片放到文章同目录下      
+
+`![这是图片](philly-magic-garden.jpg)`
 
 ### Tables表格
 
