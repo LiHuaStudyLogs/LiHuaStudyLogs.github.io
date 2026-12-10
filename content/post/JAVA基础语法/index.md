@@ -217,4 +217,5 @@ num = null;
 ![这是图片](/图片33.png)
 
 存储的不精确，自然也造成了计算的不精确        
-这个问题，后面在《》中的`BigDemical`类，得到了解决
+这个问题，后面在文章 [《JAVA提供的类》](https://markdown.com.cn)      
+中的`BigDemical`类，得到了解决

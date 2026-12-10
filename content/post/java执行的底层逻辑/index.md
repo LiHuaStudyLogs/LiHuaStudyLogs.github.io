@@ -15,12 +15,12 @@ weight: 26
 ## java语言的特点、java程序的运行过程
 
 ### java语言的特点     
-在[《Basic Java Introduction》](https://markdown.com.cn)中，我们有详细的讲述       
+在[《Basic Java Introduction》](https://lihuastudylogs.github.io/p/basic-java-introduction/)中，我们有详细的讲述       
 1. 面对对象的编程思维
 2. 有JVM虚拟机的存在，实现可以跨平台运行java程序      
 
 ### java程序的运行过程
-在[《编写java语言的环境搭建》](https://markdown.com.cn)中，我们有详细的介绍      
+在[《编写java语言的环境搭建》](https://lihuastudylogs.github.io/p/%E7%BC%96%E5%86%99java%E8%AF%AD%E8%A8%80%E7%9A%84%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/)中，我们有详细的介绍      
 1. 写源文件
 2. 编译源文件 -> 变成字节码文件
 3. 虚拟机编译字节码文件 -> CPU执行
